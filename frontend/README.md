@@ -1,16 +1,25 @@
-# React + Vite
+# LMS Project with SCORM Support
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Learning Management System (LMS) built to host, manage, and track e-learning courses with SCORM support.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User authentication with JWT
+- Role-based access (Admin / Student)
+- Admin can upload and manage SCORM courses
+- Students can enroll, study, and track their own progress
+- Course progress, score, and completion tracking
+- Admin can monitor student progress and reports
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Frontend: React (Vite)
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas
+- Authentication: JWT
+- Learning Standard: SCORM
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- frontend – React frontend
+- backend – Express backend and MongoDB models
